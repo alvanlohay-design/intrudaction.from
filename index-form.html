@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style-form.css">
+</head>
+
+<body>
+    <form>
+        <fieldset>
+            <legend>Registration Form</legend>
+        <p>
+            <label for="fullname">Full name:
+                <input type="text" name="fullname" id="fullname" placeholder="Please Enter your fullname" required>
+            </label>
+        </p>
+        <p>
+            <label for="email">Email address:
+                <input type="email" name="email" id="email" placeholder="Please Enter your email address" required>
+            </label>
+        </p>
+        <p>
+            <label for="password">Password:
+                <input type="password" name="password" id="password" required>
+            </label>
+        </p>
+        <p>Select gender:</p>
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="female" value="female">
+        <label for="female">Female</label>
+
+        <p>Select your hobbies:</p>
+        <input type="checkbox" id="reading-book" name="hobby" value="reading-books">
+        <label for="reading-books">Reading books</label>
+        <br>
+        <br>
+        <input type="checkbox" id="sports" name="hobby" value="sports">
+        <label for="sports">Sports</label>
+        <br>
+        <br>
+        <input type="checkbox" id="music" name="hobby" value="music">
+        <label for="music">Music</label>
+        <br>
+        <br>
+        <input type="checkbox" id="drawing" name="hobby" value="drawing">
+        <label for="drawing">Drawing</label>
+        <p>
+            <label for="date">Date of birth:
+                <input type="date" name="date" id="date" required>
+            </label>
+        </p>
+        <p>
+        <label for=" appointment-time">Appointment time:
+            <input type="time" name="appointment-time" id="appointment-time" required>
+        </label>
+        </p>
+        <p>
+            <label for="favorite-color">Favorite color:
+                <input type="color" name="favorite-color" id="favorite-color" required>
+            </label>
+        </p>
+        <p>
+            <label for="range">Range:
+                <input type="range" name="range" id="range" required>
+            </label>
+        </p>
+     </fieldset>
+    </form>
+</body>
+
+</html>
